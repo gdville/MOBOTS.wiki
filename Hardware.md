@@ -1,7 +1,7 @@
 #Dobot
 The Dobot Magician is similar to the Dobot V1. Both are a 3 axis 4DOF arm configured as follows (R values in cm are approximate):
 
-![Axis Labeling](http://github.com/gdville/MOBOTS/documentation/DoBotKinematics.png)
+![Axis Labeling](https://github.com/gdville/MOBOTS/blob/master/documentation/DoBotKinematics.png)
 
 
 Extension of joints and alternative mounting configuration (inverted gantry and 90 degree bulkhead mounting) are also being explored.
