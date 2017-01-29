@@ -29,4 +29,4 @@ Dobot comes stock with some kind of angle sensors (unclear whether they are the 
 
 ####J1 (X on RAMPS)
 
-![end-stops](https://github.com/gdville/MOBOTS/blob/master/documentation/x-end-stop.jpg)
+
