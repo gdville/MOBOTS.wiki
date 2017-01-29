@@ -1,12 +1,12 @@
 The current approach is using a modified [Dobot Magician](http://www.dobot.cc). Extension of joints and alternative mounting configuration (inverted gantry and 90 degree bulkhead mounting) are also being explored, but are not currently implemented. Current implementation requires the upgrade of the control electronics, sensors, and some of the structure.
 
-#Dobot
+##Dobot
 The Dobot Magician is similar to the Dobot V1. Both are a 3 axis 4DOF arm configured as follows (R values in cm are approximate):
 
 ![Axis Labeling](https://github.com/gdville/MOBOTS/blob/master/documentation/DoBotKinematics.png)
 
 
-#Hardware -Electrical
+###Controller
 Dobot never made their system open source, so modifications are nearly impossible with the stock firmware and electronics.  Following other projects to make the Dobot system usable, the MOBOTS approach also upgrades to an Arduino MEGA 2560 with a RAMPS 1.4 driver board.
 
 Here is a picture of the RAMPS board wired up to the Dobot outputs.
