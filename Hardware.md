@@ -24,9 +24,9 @@ Also put a jumper across the middle and inner pins next to the servo connectors 
 ###Endstops
 Dobot comes stock with some kind of angle sensors (unclear whether they are the same between V1 and Magician). In the spirit most other 3D printers, we've decided to use end stops for the time being to define positioning. For better precision and flexibility optical endstops are being implemented on MOBOTS. 
 
-####J2 (Y on Arduino) and J3 (Z on Arduino)
+####J2 (Y on RAMPS) and J3 (Z on RAMPS)
 
 
-####J1 (X on Arduino)
+####J1 (X on RAMPS)
 
 ![end-stops](https://github.com/gdville/MOBOTS/blob/master/documentation/x-end-stop.jpg)
