@@ -22,7 +22,7 @@ You'll need a 12V power supply for the RAMPS board, connected to the green conne
 Also put a jumper across the middle and inner pins next to the servo connectors to power join the VCC to the servo VCC.
 
 ###Endstops
-Dobot comes stock with some kind of angle sensors (unclear whether they are the same between V1 and Magician). In the spirit of most other 3D printers, we've decided to use end stops for the time being to define positioning. For better precision and flexibility optical endstops are being implemented on MOBOTS. 
+Dobot comes stock with some kind of angle sensors (unclear whether they are the same between V1 and Magician). For the sake of near term compatibility to standard 3D printing, we've decided to use end stops to define positioning. For better precision and flexibility _optical_ endstops are being implemented on MOBOTS. 
 
 Future plans are to use fiducials for positioning, but this is not yet implemented.
 
