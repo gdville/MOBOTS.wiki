@@ -3,14 +3,14 @@ Welcome to the MOBOTS wiki!
 #MOBOTS - Mars or Bust- Off the Shelf (robotic arm design and control for 3D Printing) 
 This project originated to develop a 3D printing robotic arm for [NASA's 3D-Printed Habitat Challenge] (http://bradley.edu/challenge/). Baseline hardware utilizes the DoBot Magician. The software is forked from the [Paul Morris Hill's Armour code](https://github.com/paulmorrishill/armour), designed to be a replacement for the software provided with the Dobot robotic arm.
 
-#Firmware
+[Firmware]
 This implementation uses G-Code as the arm control protocol and assumes that the arm is set up for one degree per mm.
 Repetier firmware works pretty well, but any 3D printer firmware *should* work (but is not tested).
 
-#Host software
+[Host software]
 Use [Repetier Host](http://www.repetier.com/download-now/).
 
-#Dobot
+[Dobot]
 The Dobot Magician is similar to the Dobot V1. Both are a 3 axis 4DOF arm configured as follows (R values in cm are approximate):
 
 ![axis labeling](documentation/DoBotKinematics.png)
@@ -18,7 +18,7 @@ The Dobot Magician is similar to the Dobot V1. Both are a 3 axis 4DOF arm config
 Extension of joints and alternative mounting configuration (inverted gantry and 90 degree bulkhead mounting) are also being explored.
 
 
-##Hardware -Electrical
+[Hardware -Electrical]
 Dobot never made their system open source, so modifications are nearly impossible to the stock firmware and electronics.  Following other projects to make the Dobot system usable, the Dobot approach must upgrade to an Arduino MEGA 2560 with a RAMPS 1.4 driver board.
 
 Here is a picture of the RAMPS board wired up to the Dobot outputs.
