@@ -18,12 +18,12 @@ To wire up the arm start by putting 3 jumpers across all 3 microstepping switche
 
 Then put the A4988 stepper drivers into the slots shown in the image and connect the stepper cables.
 
-You'll need a 12V power supply for the RAMPS board, connected to the green connector in the image above. I used the one that came with the Dobot by chopping the jack off the end and wiring it in.
+You'll need a 12V power supply for the RAMPS board, connected to the green connector in the image above. You can take the one that came with the Dobot by chopping the jack off the end and wiring it in.
 
 Also put a jumper across the middle and inner pins next to the servo connectors to power join the VCC to the servo VCC.
 
 ###Endstops
-Dobot comes stock with some kind of angle sensors (unclear whether they are the same between V1 and Magician). In the spirit of the Armour project and most other 3D printers, end stops are used to home. For better precision and flexibility optical endstops are being implemented on MOBOTS. 
+Dobot comes stock with some kind of angle sensors (unclear whether they are the same between V1 and Magician). In the spirit most other 3D printers, we've decided to use end stops for the time being to define positioning. For better precision and flexibility optical endstops are being implemented on MOBOTS. 
 
 ####Y and Z
 
