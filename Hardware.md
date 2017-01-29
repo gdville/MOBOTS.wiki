@@ -1,4 +1,4 @@
-The current approach is using a modified [Dobot Magician](dobot.cc). Extension of joints and alternative mounting configuration (inverted gantry and 90 degree bulkhead mounting) are also being explored.
+The current approach is using a modified [Dobot Magician](http://www.dobot.cc). Extension of joints and alternative mounting configuration (inverted gantry and 90 degree bulkhead mounting) are also being explored.
 
 
 #Dobot
