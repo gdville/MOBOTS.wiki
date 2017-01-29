@@ -6,5 +6,5 @@ Baseline [hardware](./Hardware) utilizes the DoBot Magician.
 
 The [software](./Software) is forked from [Paul Morris Hill's Armour code](https://github.com/paulmorrishill/armour), designed to replace what is provided stock (but not modifiable) with the Dobot robotic arm.
 
-Credit is also due to [open-dobot](https://github.com/maxos/open-dobot)
+Credit is also due to [open-dobot](https://github.com/maxosprojects/open-dobot).
 
