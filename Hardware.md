@@ -5,6 +5,12 @@ The Dobot Magician is similar to the Dobot V1. Both are a 3 axis 4DOF arm config
 
 ![Axis Labeling](https://github.com/gdville/MOBOTS/blob/master/documentation/DoBotKinematics.png)
 
+To access the electronics, remove the footpads from the bottom of the Magician and unscrew the four outer screws. The base plate is tightly wedged and/or glued at the edges. The adhesion can be broken by inserting a blade between the white plastic housing and the anodized aluminum base plate.
+![Baseplate Removal](https://github.com/gdville/MOBOTS/blob/master/dobot/IMAG0002.jpg)
+
+Once open, the other (inside) 4 screws can be unfastened to remove the Dobot controller board and make room for the Arduino hardware.
+![Baseplate Removal](https://github.com/gdville/MOBOTS/blob/master/dobot/IMAG0003.jpg)
+
 
 ###Controller
 Dobot never made their system open source, so modifications are nearly impossible with the stock firmware and electronics.  Following other projects to make the Dobot system usable, the MOBOTS approach also upgrades to an Arduino MEGA 2560 with a RAMPS 1.4 driver board.
