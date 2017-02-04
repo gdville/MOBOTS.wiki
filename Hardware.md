@@ -15,7 +15,7 @@ Once open, the other (inside) 4 screws can be unfastened to remove the Dobot con
 ###Controller
 Dobot never made their system open source, so modifications are nearly impossible with the stock firmware and electronics.  Following other projects to make the Dobot system usable, the MOBOTS approach also upgrades to an Arduino MEGA 2560 with a RAMPS 1.4 driver board.
 
-Here is a picture of the RAMPS board wired up to the Dobot outputs.
+After unconnecting the wiring from the Dobot board, connect up the the RAMPS board as shown .
 
 ![ramps wiring](https://github.com/gdville/MOBOTS/blob/master/documentation/ramps-wiring.jpg)
 
